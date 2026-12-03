@@ -1,0 +1,5 @@
+[phases.setup]
+aptPkgs = ["ca-certificates", "curl", "unzip"]
+
+[start]
+cmd = "node index.js"
